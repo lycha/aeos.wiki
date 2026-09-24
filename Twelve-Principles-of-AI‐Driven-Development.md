@@ -1,5 +1,3 @@
-# Twelve Principles of AI-Driven Development
-
 The short version of the [AI-Driven Development Manifesto](https://github.com/lycha/aeos/wiki/Manifesto), where each principle is argued in full.
 
 > Humans write the specification and own the contracts and the release; generators build everything deterministic; agents fill the rest inside guardrails; and work is done when it is rolled out, observed and measured.
