@@ -5,3 +5,4 @@ Welcome to the aeos wiki!
 ## Pages
 
 - **[Manifesto — AI-Driven Development](Manifesto)** — my stand on AI-driven code generation and the modern SDLC, and the belief AEOS is built to enforce.
+- **[Twelve Principles](Twelve-Principles)**, the short version of the manifesto.
