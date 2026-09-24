@@ -1,0 +1,7 @@
+Welcome to the aeos wiki!
+
+**AEOS** is a CLI that drives tickets through LLM-agent pipelines — each stage has a worker agent, a reviewer agent, and a human approval gate.
+
+## Pages
+
+- **[Manifesto — AI-Driven Development](Manifesto)** — my stand on AI-driven code generation and the modern SDLC, and the belief AEOS is built to enforce.
