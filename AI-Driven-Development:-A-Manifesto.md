@@ -1,5 +1,3 @@
-# AI-Driven Development: A Manifesto
-
 *A stand on AI-driven code generation and the modern SDLC, and the belief that [AEOS](https://github.com/lycha/aeos) is built to enforce. Adopt it, adapt it, and build a team and a process around it.*
 
 ---
