@@ -12,6 +12,16 @@
 
 ---
 
+## Why this works now
+
+Model-driven development and behaviour-driven development asked for the same thing this manifesto does: write the specification first and generate or verify the code from it. Both depended on human discipline. Under deadline pressure people edited the code directly, skipped updating the models and feature files, and the specification drifted away from the running system.
+
+In an agentic pipeline, the pipeline enforces the discipline. A deterministic orchestrator runs it, and agents are steps inside it. When a check fails, the work always goes back for rework, and after a configurable number of failed attempts it escalates to a human. Everything an agent is judged against (the specification, the contracts, the generated tests and the review rubrics) is defined outside the agent's workspace, so an agent cannot weaken the checks it has to pass. The specification also stays small. It covers the structure (contracts, schemas, invariants and scenarios), and agents write the logic that model-driven tools could never generate.
+
+The size of each specification is a choice made for each piece of work. A team can specify a whole payment service at once, or only its dunning process, and most work should be sliced small. Each slice is deployed continuously, released behind a flag, and measured against its success metric, and what the team learns goes back into the specification as an amendment. The specification is a living artefact that changes as often as the code.
+
+---
+
 ## How the work should flow
 
 ### People own intent, agents own execution
