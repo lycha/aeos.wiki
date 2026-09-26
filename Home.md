@@ -6,3 +6,4 @@ Welcome to the aeos wiki!
 
 - **[Manifesto — AI-Driven Development](https://github.com/lycha/aeos/wiki/AI-Driven-Development-A-Manifesto)** — my stand on AI-driven code generation and the modern SDLC, and the belief AEOS is built to enforce.
 - **[Twelve Principles](Twelve-Principles-of-AI%E2%80%90Driven-Development)**, the short version of the manifesto.
+- **[Laws Behind the Principles](Laws-Behind-the-Principles)**, the engineering laws each principle rests on.
